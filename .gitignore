@@ -1,0 +1,4 @@
+# Newsletter drafts and working notes — not part of the public starter kit
+essay-*.md
+*.draft.md
+.DS_Store
